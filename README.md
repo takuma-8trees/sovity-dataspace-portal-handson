@@ -4,7 +4,7 @@
 
 ## Quick start
 
-- ローカル体験セット: [dataspace-portal-local/README.md](./dataspace-portal-local/README.md)
+- ローカル体験セット: [src/README.md](./src/README.md)
 
 ## Notes
 

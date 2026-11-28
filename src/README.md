@@ -49,13 +49,13 @@ openssl rand -hex 32
 ## 4) 起動
 
 ```bash
-docker compose --env-file .env -f docker-compose.portal-local.yaml up -d
+docker compose --env-file .env -f Docker-compose.yaml up -d
 ```
 
 ログを見る場合:
 
 ```bash
-docker compose -f docker-compose.portal-local.yaml logs -f --tail=200
+docker compose -f Docker-compose.yaml logs -f --tail=200
 ```
 
 ## 5) アクセス
@@ -67,13 +67,13 @@ docker compose -f docker-compose.portal-local.yaml logs -f --tail=200
 ## 6) 停止/破棄
 
 ```bash
-docker compose -f docker-compose.portal-local.yaml down
+docker compose -f Docker-compose.yaml down
 ```
 
 DB も含めて完全削除:
 
 ```bash
-docker compose -f docker-compose.portal-local.yaml down -v
+docker compose -f Docker-compose.yaml down -v
 ```
 
 ## トラブルシュート
