@@ -29,8 +29,8 @@ sovity提供のPortal Backend・Frontendのコンテナイメージ v7.3.2 を�
 - `src/Caddyfile`：フロントエンドとAPIのルーティング、OAuth2 Proxyとの接続設定。
 - `src/.env.example`：環境変数の設定例。
 
-CaaS・DAPS連携は未設定であり、本番環境向けではありません。設定ファイルの公式資材からの転用範囲は未確定です。
+CaaS・DAPS連携は未設定であり、本番環境向けではありません。本リポジトリの構成ファイルは、既存の検証環境を参考に独自に作成したローカル体験用の資材です。Portal本体への変更は行っていません。
 
 ## ライセンス
 
-公式Portal v7.3.2は [GNU AGPL v3](https://github.com/sovity/dataspace-portal/blob/v7.3.2/LICENSE) で提供されています。各依存ソフトウェアにはそれぞれのライセンスが適用されます。設定ファイルの由来を確認するまで、本リポジトリの追加資材に別ライセンスを指定しません。
+公式Portal v7.3.2は [GNU AGPL v3](https://github.com/sovity/dataspace-portal/blob/v7.3.2/LICENSE) で提供されています。各依存ソフトウェアにはそれぞれのライセンスが適用されます。本リポジトリで独自に作成した構成ファイル（`src/Docker-compose.yaml`、`src/Caddyfile`、`src/.env.example`）は [MIT License](LICENSE) の下で提供します。第三者のソフトウェアや上流由来の資材にはMIT Licenseを適用せず、それぞれの元のライセンスを維持します。
